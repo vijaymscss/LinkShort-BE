@@ -1,0 +1,6 @@
+certifi==2026.11.20
+dnspython==2.9.2
+fastapi==0.165.0
+pymongo==4.20.2
+python-dotenv==1.2.4
+uvicorn==0.55.0
